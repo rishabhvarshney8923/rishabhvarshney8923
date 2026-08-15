@@ -38,10 +38,10 @@ A student task and assignment management system designed to help students effici
 
 [![Student-Task-Manager](https://github-readme-stats.vercel.app/api/pin/?username=rishabhvarshney8923&repo=Student-Task-Manager&theme=nord&border_color=7dd3fc&title_color=7dd3fc)](https://github.com/rishabhvarshney8923/Student-Task-Manager)
 
-| Layer      | Technology            |
-|------------|------------------------|
-| Core       | Python / Java          |
-| Domain     | Task & Deadline Tracking |
+| Layer      | Technology                            |
+|------------|---------------------------------------|
+| Core       |      Task & User Management Logic     |
+| Domain     |      Task & Deadline Tracking         |
 
 🔗 [Live Demo](https://student-task-manager-ten-rho.vercel.app/login) &nbsp;|&nbsp; 💻 [Source Code](https://github.com/rishabhvarshney8923/Student-Task-Manager)
 
